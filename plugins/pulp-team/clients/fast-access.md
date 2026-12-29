@@ -6,5 +6,6 @@ Saudi fulfilment and logistics for e-commerce founders. Storage, pick and pack, 
 - Arabic leads, in natural Saudi colloquial.
 - Campaign line: خلّها علينا. Second option: التشغيل علينا.
 - Be careful with religious occasions in the Saudi market. Mawlid content was judged unsuitable.
+- A brandbook exists but its grid, fonts and logo rules are not in this card. Get it before any design.
 - Recurring formats: Data Drop (tweet card over a documentary photo), Speed Receipts (thermal receipt with real order times; verify order numbers), checklists with single objects on brand colour.
 - Paid media and photo or video production are outside the current scope.
