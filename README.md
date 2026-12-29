@@ -6,16 +6,16 @@ One manager and nine specialist agents for Ramzi's work at Pulp. Keep this repo 
 
 | Name | Role | Model |
 | :- | :- | :- |
-| **Nadim** | Manager. Picks the smallest crew, briefs them, hands over one result | whichever model your chat uses |
-| **Rita** | Intake. Long files, transcripts and feedback into one short list | Haiku |
-| **Dalia** | Research, audits, benchmarks, due diligence | Sonnet |
-| **Karim** | Strategy, pitches, proposals, campaign and venture plans | Opus |
-| **Yara** | English and Arabic copy | Opus |
-| **Nour** | Art direction, image prompts, designer briefs | Opus |
-| **Tala** | Finished decks, carousels, Illustrator scripts, packaging | Opus |
-| **Fares** | Websites, Shopify, apps, hosting, security | Sonnet |
-| **Jad** | Calendars, Drive filing, scheduling, email campaigns | Sonnet |
-| **Hala** | One final review before the client sees it | Sonnet |
+| **Jobs** | Manager. Picks the smallest crew, briefs them, hands over one result | whichever model your chat uses |
+| **Rosetta** | Intake. Long files, transcripts and feedback into one short list | Haiku |
+| **Darwin** | Research, audits, benchmarks, due diligence | Sonnet |
+| **Bin Walid** | Strategy, pitches, proposals, campaign and venture plans | Opus |
+| **Gibran** | English and Arabic copy | Opus |
+| **Michelangelo** | Art direction, image prompts, designer briefs | Opus |
+| **Stradivari** | Finished decks, carousels, Illustrator scripts, packaging | Opus |
+| **Lovelace** | Websites, Shopify, apps, hosting, security | Sonnet |
+| **Escoffier** | Calendars, Drive filing, scheduling, email campaigns | Sonnet |
+| **Socrates** | One final review before the client sees it | Sonnet |
 
 ## Install once
 
@@ -29,17 +29,21 @@ One manager and nine specialist agents for Ramzi's work at Pulp. Keep this repo 
 
 ## Use it
 
-Start a new chat and talk to the manager:
+Start a new chat for each job and talk to Jobs. If Claude doesn't pick it up, type `/pulp-team:manager` first.
 
-- "Nadim, plan the February calendar for Emirates Extrusion."
-- "Nadim, here's the client feedback on the EFG posts. Sort it out."
-- "Ask Yara for three headline options for this post."
+A good request has the client, the result you want, the material, and what is already decided:
 
-If Claude doesn't pick it up, type `/pulp-team:manager` first.
+> "Jobs, turn the attached call notes into a change list for the EFG January posts, then rewrite the captions that changed. Keep the approved headlines."
+
+- **You know who you need?** Ask by name: "Ask Gibran for three headline options for this post." It uses fewer tokens than a full crew.
+- **Several steps?** Ask Jobs and let him choose.
+- **Revisions:** stay in the same chat, so the same agent carries on.
+- **Approvals:** say exactly what you approve: "Schedule posts 3 and 4 on LinkedIn." Agents stop and ask before images, posting, spending, deleting or live sites.
+- **Small things:** a quick question needs no agent.
 
 ## Change it
 
-Say "update the team: Yara should never use exclamation marks for Fast Access" and Claude finds the right file. Or edit it on GitHub yourself:
+Say "update the team: Gibran should never use exclamation marks for Fast Access" and Claude finds the right file. Or edit it on GitHub yourself:
 
 | To change | Edit |
 | :- | :- |
@@ -51,7 +55,7 @@ There is no version number on purpose: every commit counts as an update. `python
 
 ## How it saves tokens
 
-- **Small jobs use no agents.** Each agent starts from zero and costs its own tokens, so Nadim does short work himself.
+- **Small jobs use no agents.** Each agent starts from zero and costs its own tokens, so Jobs does short work himself.
 - **Only short descriptions are always loaded.** An agent's full instructions load when it runs.
 - **One client card per job,** never the whole set.
 - **Work moves as files.** Agents write to disk and report back in about 200 words.
