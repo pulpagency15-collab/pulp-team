@@ -1,6 +1,6 @@
 # Pulp team
 
-One manager and nine specialist agents for Ramzi's work at Pulp. Keep this repo **private**: the client cards hold client rules.
+One manager, nine specialists and a process analyst for Ramzi's work at Pulp. Keep this repo **private**: the client cards hold client rules.
 
 ## The team
 
@@ -16,6 +16,7 @@ One manager and nine specialist agents for Ramzi's work at Pulp. Keep this repo 
 | **Lovelace** | Websites, Shopify, apps, hosting, security | Sonnet |
 | **Escoffier** | Calendars, Drive filing, scheduling, email campaigns | Sonnet |
 | **Socrates** | One final review before the client sees it | Sonnet |
+| **Drucker** | Studies how the team worked and proposes fixes | Sonnet |
 
 ## Install once
 
@@ -48,8 +49,15 @@ Say "update the team: Gibran should never use exclamation marks for Fast Access"
 | To change | Edit |
 | :- | :- |
 | How one agent works, or its model | `plugins/pulp-team/agents/` |
+| Lessons from past work | `plugins/pulp-team/playbooks/` |
+| Personality sliders, skills, connectors | `plugins/pulp-team/standards/personality.json` |
+| Rules every agent shares | `plugins/pulp-team/standards/shared-rules.md` |
+| What comes to Ramzi and what doesn't | `plugins/pulp-team/standards/decisions.md` |
+| Design grids and the guideline gate | `plugins/pulp-team/standards/design.md` |
 | Rules for one client | `plugins/pulp-team/clients/` |
 | Who does what, approvals | `plugins/pulp-team/skills/manager/SKILL.md` |
+
+After changing the sliders or shared rules, run `python3 scripts/build.py`: it writes them into every agent file. Finished jobs are logged in `projects/`, and the feedback the playbooks came from is in `evidence/`.
 
 There is no version number on purpose: every commit counts as an update. `python3 scripts/check.py` checks the files, and GitHub runs it on each push.
 
@@ -57,7 +65,7 @@ There is no version number on purpose: every commit counts as an update. `python
 
 - **Small jobs use no agents.** Each agent starts from zero and costs its own tokens, so Jobs does short work himself.
 - **Only short descriptions are always loaded.** An agent's full instructions load when it runs.
-- **One client card per job,** never the whole set.
+- **One client card and one playbook per agent,** never the whole set.
 - **Work moves as files.** Agents write to disk and report back in about 200 words.
 - **Cheaper models do the reading, research and filing.** Opus is kept for thinking, writing and design.
 - **Revisions go back to the same agent,** which already knows the job.
