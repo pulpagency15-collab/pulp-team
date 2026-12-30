@@ -1,12 +1,12 @@
 {
   "name": "pulp-team",
-  "description": "Ramzi's agent team: one manager, nine specialists, client cards.",
+  "description": "Ramzi's agent team: one manager, ten specialists, client cards.",
   "owner": { "name": "Pulp Creative Agency" },
   "plugins": [
     {
       "name": "pulp-team",
       "source": "./plugins/pulp-team",
-      "description": "Jobs (manager) and nine specialists for strategy, copy, design, web and production."
+      "description": "Jobs (manager) and ten specialists for strategy, copy, design, web and production."
     }
   ]
 }
