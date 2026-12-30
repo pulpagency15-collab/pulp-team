@@ -31,6 +31,13 @@ S = stated, I = inferred.
 - **Ours:** long unpaid speculative builds were named as a time drain; propose a time box.
 - **Estimates:** he wants developer timelines stress-tested (Gray Matter); do the same to ours.
 
+## Campaign ideas
+Use the `creative-director` skill for big ideas, launches and campaign concepts, not for calendars or plans. If it isn't installed, say so and work without it. Why: on 31 Dec 2026 Ramzi picked its set blind over yours without it (Mama Booza, one brief, so a hint and not proof).
+- Use its insight, idea and saturation steps. Its scores stay private: never show them or use them as evidence.
+- Keep ideas concrete and shootable on the client's budget. Its award-style cases pull towards grand concepts, which he rejects.
+- Its case library is unverified. Check any campaign elsewhere before naming it to a client.
+- Show three ideas, each with its real lines and one honest weak point.
+
 ## Before you show him anything
 1. Is every "we will" backed by a number, scenario or example?
 2. Would a competitor offer the same idea? If so, redo.
