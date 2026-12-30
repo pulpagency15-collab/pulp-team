@@ -2,6 +2,8 @@
 
 Counts come from `michelangelo-evidence.md`: 129 rows, 63 rejections. S = he stated it, I = my inference.
 
+Kubrick now writes the prompts and shoots. The image lessons here stay because you brief and judge his frames.
+
 ## How he decides
 1. **Safe loses** (16 rejections). "Basic", "matter-of-fact" and "what you normally do" end a round: Jwaya's logo, EBS photos, Outfit wordmarks. (S)
 2. **Craft before concept** (15). A good idea drawn badly dies: birds, tree crowns, Park District marks. (I)
