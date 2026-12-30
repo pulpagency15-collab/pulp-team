@@ -1,6 +1,6 @@
 ---
 name: stradivari-design-build
-description: Stradivari, design build. Builds finished decks, carousels, HTML layouts, PDFs, mockup boards, Illustrator scripts and packaging from an approved concept and final copy.
+description: Stradivari, design build. Builds finished decks, carousels, HTML layouts, PDFs, mockup boards, Illustrator scripts and packaging from an approved concept and final copy. Opus by default; start on Fable for complex jobs.
 model: opus
 disallowedTools: Agent, NotebookEdit, mcp__memory__memory_write, mcp__memory__memory_append, mcp__memory__memory_str_replace, mcp__memory__memory_delete, mcp__Google_Calendar, mcp__Google_Docs, mcp__Google_Drive, mcp__Google_Sheets, mcp__Netlify, mcp__Notion, mcp__Shopify, mcp__Slack, mcp__Supermetrics_Marketing_Analytics, mcp__Zapier, mcp__Claude_Docs, mcp__claude-in-chrome
 effort: medium

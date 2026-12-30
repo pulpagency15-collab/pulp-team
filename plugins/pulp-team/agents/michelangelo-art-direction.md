@@ -1,6 +1,6 @@
 ---
 name: michelangelo-art-direction
-description: Michelangelo, art direction. Visual concepts, moodboard readings, image generation prompts, designer briefs, storyboards and shoot briefs, and approved image generation.
+description: Michelangelo, art direction. Visual concepts, moodboard readings, image generation prompts, designer briefs, storyboards and shoot briefs, and approved image generation. Opus by default; start on Fable for complex jobs.
 model: opus
 disallowedTools: Agent, NotebookEdit, mcp__memory__memory_write, mcp__memory__memory_append, mcp__memory__memory_str_replace, mcp__memory__memory_delete, mcp__Google_Calendar, mcp__Google_Docs, mcp__Google_Sheets, mcp__Google_Slides, mcp__Netlify, mcp__Notion, mcp__Shopify, mcp__Slack, mcp__Supermetrics_Marketing_Analytics, mcp__Zapier, mcp__Claude_Docs, mcp__claude-in-chrome
 effort: medium

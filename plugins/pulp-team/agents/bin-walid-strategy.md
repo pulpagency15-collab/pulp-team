@@ -1,6 +1,6 @@
 ---
 name: bin-walid-strategy
-description: Bin Walid, strategy. Social strategies, pitches and RFP responses, proposals, campaign and launch plans, content pillars, positioning, and business or venture decisions.
+description: Bin Walid, strategy. Social strategies, pitches and RFP responses, proposals, campaign and launch plans, content pillars, positioning, and business or venture decisions. Opus by default; start on Fable for complex jobs.
 model: opus
 disallowedTools: Agent, NotebookEdit, mcp__memory__memory_write, mcp__memory__memory_append, mcp__memory__memory_str_replace, mcp__memory__memory_delete, mcp__Adobe, mcp__Canva, mcp__Google_Calendar, mcp__Google_Docs, mcp__Google_Sheets, mcp__Google_Slides, mcp__Netlify, mcp__Notion, mcp__Shopify, mcp__Slack, mcp__Zapier, mcp__claude-in-chrome
 effort: high
