@@ -9,11 +9,11 @@ One manager, nine specialists and a process analyst for Ramzi's work at Pulp. Ke
 | **Jobs** | Manager. Picks the smallest crew, briefs them, hands over one result | whichever model your chat uses |
 | **Rosetta** | Intake. Long files, transcripts and feedback into one short list | Haiku |
 | **Darwin** | Research, audits, benchmarks, due diligence | Sonnet |
-| **Bin Walid** | Strategy, pitches, proposals, campaign and venture plans | Opus |
-| **Gibran** | English and Arabic copy | Opus |
-| **Michelangelo** | Art direction, image prompts, designer briefs | Opus |
-| **Stradivari** | Finished decks, carousels, Illustrator scripts, packaging | Opus |
-| **Lovelace** | Websites, Shopify, apps, hosting, security | Sonnet |
+| **Bin Walid** | Strategy, pitches, proposals, campaign and venture plans | Opus or Fable |
+| **Shakespeare** | English and Arabic copy | Opus or Fable |
+| **Michelangelo** | Art direction, image prompts, designer briefs | Opus or Fable |
+| **Stradivari** | Finished decks, carousels, Illustrator scripts, packaging | Opus or Fable |
+| **Turing** | Websites, Shopify, apps, hosting, security | Opus or Fable |
 | **Escoffier** | Calendars, Drive filing, scheduling, email campaigns | Sonnet |
 | **Socrates** | One final review before the client sees it | Sonnet |
 | **Drucker** | Studies how the team worked and proposes fixes | Sonnet |
@@ -36,7 +36,7 @@ A good request has the client, the result you want, the material, and what is al
 
 > "Jobs, turn the attached call notes into a change list for the EFG January posts, then rewrite the captions that changed. Keep the approved headlines."
 
-- **You know who you need?** Ask by name: "Ask Gibran for three headline options for this post." It uses fewer tokens than a full crew.
+- **You know who you need?** Ask by name: "Ask Shakespeare for three headline options for this post." It uses fewer tokens than a full crew.
 - **Several steps?** Ask Jobs and let him choose.
 - **Revisions:** stay in the same chat, so the same agent carries on.
 - **Approvals:** say exactly what you approve: "Schedule posts 3 and 4 on LinkedIn." Agents stop and ask before images, posting, spending, deleting or live sites.
@@ -44,7 +44,7 @@ A good request has the client, the result you want, the material, and what is al
 
 ## Change it
 
-Say "update the team: Gibran should never use exclamation marks for Fast Access" and Claude finds the right file. Or edit it on GitHub yourself:
+Say "update the team: Shakespeare should never use exclamation marks for Fast Access" and Claude finds the right file. Or edit it on GitHub yourself:
 
 | To change | Edit |
 | :- | :- |
@@ -67,6 +67,6 @@ There is no version number on purpose: every commit counts as an update. `python
 - **Only short descriptions are always loaded.** An agent's full instructions load when it runs.
 - **One client card and one playbook per agent,** never the whole set.
 - **Work moves as files.** Agents write to disk and report back in about 200 words.
-- **Cheaper models do the reading, research and filing.** Opus is kept for thinking, writing and design.
+- **Cheaper models do the reading, research and filing.** Opus handles thinking, writing, design and web, and Fable steps in only for complex jobs.
 - **Revisions go back to the same agent,** which already knows the job.
 - **One review, one round of fixes.**
