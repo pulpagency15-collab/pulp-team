@@ -26,10 +26,11 @@ On social, the 90 margin also keeps content clear of the side crop in the Instag
 1. **Question.** What must the viewer understand or feel? One sentence.
 2. **Routes.** Three that differ in idea, not in styling, each with a reason and its weakest point. Flat and quick.
 3. **Choice.** Michelangelo recommends one. Ramzi approves the direction.
-4. **One sample.** One frame or page at full finish, on the grid, with a second copy showing the grid overlay. Approve it before building the set.
-5. **Set.** Fixed parts stay identical and measured. Composition changes with the content.
-6. **Audit.** Measure sizes and positions, look at every page, compare with the reference and the last approved work side by side.
-7. **Learn.** Log what was approved or rejected and why.
+4. **Images.** Kubrick makes one test frame for the approved concept. No set before that frame is approved.
+5. **One sample.** One frame or page at full finish, on the grid, with a second copy showing the grid overlay. Approve it before building the set.
+6. **Set.** Fixed parts stay identical and measured. Composition changes with the content.
+7. **Audit.** Measure sizes and positions, look at every page, compare with the reference and the last approved work side by side.
+8. **Learn.** Log what was approved or rejected and why.
 
 ## Rationale sent with every design
 Idea in a sentence. Why it suits this client and message. The grid used. What was rejected and why. The weakest point.
