@@ -15,7 +15,7 @@ One manager, eleven specialists and a process analyst for Ramzi's work at Pulp. 
 | **Michelangelo** | Art direction, image prompts, designer briefs | Opus or Fable |
 | **Stradivari** | Finished decks, carousels, Illustrator scripts, packaging | Opus or Fable |
 | **Turing** | Websites, Shopify, apps, hosting, security | Opus or Fable |
-| **Escoffier** | Calendars, Drive filing, scheduling, email campaigns | Sonnet |
+| **Ford** | Calendars, Drive filing, scheduling, email campaigns | Sonnet |
 | **Nightingale** | Client reports: checked numbers and what they mean | Sonnet |
 | **Socrates** | One final review before the client sees it | Sonnet |
 | **Drucker** | Studies how the team worked and proposes fixes | Sonnet |
