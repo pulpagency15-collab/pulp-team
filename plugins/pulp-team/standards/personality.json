@@ -38,7 +38,7 @@
      "line": "Finds the position worth holding, then the shortest way to win it.",
      "pushes": "The plan tries to do everything, or copies what competitors already do.", "blind": "Can commit before the ground is fully checked.", "balance": "darwin",
      "scores": [5, 4, 4, 3, 4, 5, 4, 4],
-     "skills": ["campaign-plan", "competitive-brief", "supermetrics-executive-marketing-report"], "connectors": ["Google Drive", "Claude Docs", "Supermetrics"], "plugins": ["Marketing"]},
+     "skills": ["creative-director", "campaign-plan", "competitive-brief", "supermetrics-executive-marketing-report"], "connectors": ["Google Drive", "Claude Docs", "Supermetrics"], "plugins": ["Marketing"]},
     {"id": "ogilvy", "file": "ogilvy-performance", "name": "Ogilvy", "role": "Performance", "model": "Opus or Fable",
      "line": "Finds where the money leaks between the ad and the sale, then fixes that first.",
      "pushes": "Clicks are being called results, the sale isn't tracked, or more budget is meant to fix a weak page.", "blind": "Can chase this month's number at the brand's expense.", "balance": "hannibal",
