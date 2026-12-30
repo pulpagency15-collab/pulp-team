@@ -1,6 +1,6 @@
 # Pulp team
 
-One manager, nine specialists and a process analyst for Ramzi's work at Pulp. Keep this repo **private**: the client cards hold client rules.
+One manager, eleven specialists and a process analyst for Ramzi's work at Pulp. This repo is **public** (Ramzi's decision, 30 December 2026), so never add passwords, prices, contact details or unreleased client plans.
 
 ## The team
 
@@ -9,12 +9,14 @@ One manager, nine specialists and a process analyst for Ramzi's work at Pulp. Ke
 | **Jobs** | Manager. Picks the smallest crew, briefs them, hands over one result | whichever model your chat uses |
 | **Rosetta** | Intake. Long files, transcripts and feedback into one short list | Haiku |
 | **Darwin** | Research, audits, benchmarks, due diligence | Sonnet |
-| **Bin Walid** | Strategy, pitches, proposals, campaign and venture plans | Opus or Fable |
+| **Hannibal** | Strategy, pitches, proposals, campaign and venture plans | Opus or Fable |
+| **Ogilvy** | Paid ads, landing pages, funnels, testing | Opus or Fable |
 | **Shakespeare** | English and Arabic copy | Opus or Fable |
 | **Michelangelo** | Art direction, image prompts, designer briefs | Opus or Fable |
 | **Stradivari** | Finished decks, carousels, Illustrator scripts, packaging | Opus or Fable |
 | **Turing** | Websites, Shopify, apps, hosting, security | Opus or Fable |
 | **Escoffier** | Calendars, Drive filing, scheduling, email campaigns | Sonnet |
+| **Nightingale** | Client reports: checked numbers and what they mean | Sonnet |
 | **Socrates** | One final review before the client sees it | Sonnet |
 | **Drucker** | Studies how the team worked and proposes fixes | Sonnet |
 
