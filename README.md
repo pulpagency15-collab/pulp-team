@@ -1,6 +1,6 @@
 # Pulp team
 
-One manager, eleven specialists and a process analyst for Ramzi's work at Pulp. This repo is **public** (Ramzi's decision, 30 December 2026), so never add passwords, prices, contact details or unreleased client plans.
+One manager, twelve specialists and a process analyst for Ramzi's work at Pulp. This repo is **public** (Ramzi's decision, 30 December 2026), so never add passwords, prices, contact details or unreleased client plans.
 
 ## The team
 
@@ -12,7 +12,8 @@ One manager, eleven specialists and a process analyst for Ramzi's work at Pulp. 
 | **Hannibal** | Strategy, pitches, proposals, campaign and venture plans | Opus or Fable |
 | **Ogilvy** | Paid ads, landing pages, funnels, testing | Opus or Fable |
 | **Shakespeare** | English and Arabic copy | Opus or Fable |
-| **Michelangelo** | Art direction, image prompts, designer briefs | Opus or Fable |
+| **Michelangelo** | Art direction, brand guidelines, designer briefs | Opus or Fable |
+| **Kubrick** | Photography, image prompts, shot lists | Opus or Fable |
 | **Stradivari** | Finished decks, carousels, Illustrator scripts, packaging | Opus or Fable |
 | **Turing** | Websites, Shopify, apps, hosting, security | Opus or Fable |
 | **Ford** | Calendars, Drive filing, scheduling, email campaigns | Sonnet |
