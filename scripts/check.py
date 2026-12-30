@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks the team files: required fields, length limits, manager's table, secrets."""
-import re, sys
+import re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "plugins" / "pulp-team"
@@ -22,6 +22,7 @@ manager = (ROOT / "skills/manager/SKILL.md").read_text(encoding="utf-8")
 
 for f in sorted((ROOT / "agents").glob("*.md")):
     meta, body = front(f)
+    body = body.split("<!-- built")[0]
     words, desc = len(body.split()), meta.get("description", "")
     if meta.get("name") != f.stem:
         errors.append(f"{f.name}: name must be '{f.stem}'")
@@ -29,8 +30,8 @@ for f in sorted((ROOT / "agents").glob("*.md")):
         errors.append(f"{f.name}: description missing")
     if len(desc.split()) > 45:
         errors.append(f"{f.name}: description is over 45 words")
-    if words > 600:
-        errors.append(f"{f.name}: {words} words, limit 600")
+    if words > 450:
+        errors.append(f"{f.name}: {words} words, limit 450")
     if meta.get("model") not in MODELS:
         errors.append(f"{f.name}: model '{meta.get('model')}' not recognised")
     if f"`{f.stem}`" not in manager:
@@ -47,6 +48,16 @@ for c in sorted(cards):
     if n > 450:
         errors.append(f"{c}: {n} words, limit 450")
 
+for f in sorted((ROOT / "agents").glob("*.md")):
+    p = ROOT / "playbooks" / f.name
+    if not p.exists():
+        errors.append(f"{f.stem}: playbook missing")
+    elif len(p.read_text(encoding="utf-8").split()) > 1050:
+        errors.append(f"{f.stem}: playbook is over 1,000 words")
+built = subprocess.run([sys.executable, str(ROOT.parent.parent / "scripts/build.py"), "--check"], capture_output=True, text=True)
+if built.returncode:
+    errors.append(built.stderr.strip())
+
 for s in (ROOT / "skills").glob("*/SKILL.md"):
     standing += len(front(s)[0].get("description", ""))
 
@@ -56,9 +67,9 @@ for f in ROOT.parent.parent.rglob("*"):
         if SECRET.search(f.read_text(encoding="utf-8", errors="ignore")):
             errors.append(f"{f.name}: looks like it contains a key or token")
 
-print(f"{'agent':22}{'model':9}{'effort':9}words")
+print(f"{'agent':28}{'model':9}{'effort':9}words")
 for r in rows:
-    print(f"{r[0]:22}{r[1]:9}{r[2]:9}{r[3]}")
+    print(f"{r[0]:28}{r[1]:9}{r[2]:9}{r[3]}")
 print(f"\nclient cards: {len(cards)}")
 print(f"always loaded (descriptions): roughly {standing // 4} tokens")
 if errors:
