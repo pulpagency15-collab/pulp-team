@@ -39,6 +39,7 @@ A good request has the client, the result you want, the material, and what is al
 
 > "Jobs, turn the attached call notes into a change list for the EFG January posts, then rewrite the captions that changed. Keep the approved headlines."
 
+- **Several pieces or a new look?** The brief gate runs first: you see one finished sample, or three routes for a new look, before the rest is built. You answer approve, change or reject. Type `/pulp-team:brief-gate` to use it without the team.
 - **You know who you need?** Ask by name: "Ask Shakespeare for three headline options for this post." It uses fewer tokens than a full crew.
 - **Several steps?** Ask Jobs and let him choose.
 - **Revisions:** stay in the same chat, so the same agent carries on.
