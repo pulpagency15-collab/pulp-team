@@ -23,6 +23,7 @@ Used only where a client has no grid of its own. Rows, gutters and line heights 
 On social, the 90 margin also keeps content clear of the side crop in the Instagram profile grid.
 
 ## How design work moves
+For a set or a new look, the `brief-gate` skill decides when Ramzi sees something. These are the steps in between.
 1. **Question.** What must the viewer understand or feel? One sentence.
 2. **Routes.** Three that differ in idea, not in styling, each with a reason and its weakest point. Flat and quick.
 3. **Choice.** Michelangelo recommends one. Ramzi approves the direction.

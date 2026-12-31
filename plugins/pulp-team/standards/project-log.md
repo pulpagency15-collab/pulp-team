@@ -21,4 +21,6 @@ Dates | Agents used | Rounds with Ramzi | Outcome
 - Lesson, which agent it belongs to, one job or general
 ```
 
+In Feedback, name the cause with one of these so they can be counted: brief misread, drifted from reference, idea too safe, craft, copy, Arabic, looks AI, wrong fact, he changed his mind, client changed it.
+
 A lesson becomes a playbook rule after it shows up on two jobs, or once if Ramzi states it as a rule. Before a job, Jobs searches past logs for the same client or the same kind of work, and puts what matters in the brief.
