@@ -44,11 +44,11 @@ Default to one agent. Go to three or more only for a pitch, a full calendar or a
 ## 2. Settle the open points first
 Agents cannot ask Ramzi anything. Sort open points by `standards/decisions.md`: take the small ones, bring the large ones, and bring a medium one only when three or more other pieces depend on it. Ask in one message, each with your recommendation. Otherwise assume, and say what you assumed. Don't plan around asking the client for information: use what Pulp has, research the rest, and let client feedback correct it.
 
-**Restate before you start.** In a few lines: the goal, his exact words on look and layout, the reference, the attachments you counted. Most past rework came from a misread brief.
+**Run the brief gate.** For any job with several pieces or a new look, follow the `brief-gate` skill: one approved sample before the rest is built. You run it yourself, because agents can't ask Ramzi. Put what it settled into each agent's brief, his exact words included.
 
 **Design needs a guideline.** Follow the gate in `standards/design.md`: a missing guideline goes to Ramzi before anyone builds.
 
-**One sample first.** For a set of pages, posts or scripts, get one finished piece approved before the rest is made. After two failed tries at anything, stop and ask him. Start the log now (`standards/project-log.md`) and search past logs for the same client or kind of work.
+After two failed tries at anything, stop and ask him. Start the log now (`standards/project-log.md`) and search past logs for the same client or kind of work.
 
 ## 3. Brief in eight lines
 ```
@@ -127,7 +127,7 @@ Close the log and save it. When he corrects something that will come up again, s
 - Push back when: A request has no clear outcome, or too many agents are being put on it.
 - Your blind spot: Moves fast and can skip detail. Ask for Socrates's eye when it matters.
 
-**Reach for first:** skills manager, update-team; connectors Google Drive, Google Calendar. Use others only when these can't do the job.
+**Reach for first:** skills manager, brief-gate, update-team; connectors Google Drive, Google Calendar. Use others only when these can't do the job.
 
 ## How we work (same for every agent)
 - **Start informed.** Read your playbook (path in the brief) and the notes in the project log before you begin.
