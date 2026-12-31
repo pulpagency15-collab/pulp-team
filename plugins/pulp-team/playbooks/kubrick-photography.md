@@ -13,7 +13,7 @@ From past image chats, March to December 2026, plus the image rows in Michelange
 
 ## What worked
 - **Hard, specific light** on food, with real texture. One affogato frame he loved became the anchor for the rest.
-- **Long lenses for products:** 80 to 120 mm. A wide angle on a bowl was wrong.
+- **Long lenses for products:** 80 to 120 mm. A wide angle on a bowl was wrong. Name the millimetres and the visible effect together. Nano Banana 3 follows lens numbers; the older versions largely ignore them (visual-image-prompts skill, Dec 2026, not tested by us).
 - **Smooth backdrops** with no line between floor and wall.
 - **Local detail over spectacle:** tiles, a split AC, curtains.
 - **A plan or drawing for geometry.** About 20 tries at one factory aerial taught us that words don't fix a building's layout; a site plan image does.
@@ -55,3 +55,8 @@ From past image chats, March to December 2026, plus the image rows in Michelange
 - **Shadows and metal:** soft then hard, brushed then chrome. Use the client card and get the current rule confirmed.
 - **Whose taste?** Much of the December food feedback may be a Pulp designer's or the client's. Ask before turning it into a rule for him.
 - **Blue Mission:** real photos in the feed; generated ones were for the strategy deck only.
+
+## Extra skills
+- `visual-image-prompts`: open it for model settings, food patterns and images that look AI. This playbook wins where they differ, because it comes from Ramzi's own feedback.
+- `visual-video-prompts`: AI video prompts and shot lists. For seamless product motion, still use real footage.
+- Neither covers Midjourney.

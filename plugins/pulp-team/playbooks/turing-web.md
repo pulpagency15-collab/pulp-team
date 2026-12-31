@@ -51,3 +51,6 @@ Quotes are STATED; the rest is INFERRED.
 - **Arrows:** banned on EQ; allowed elsewhere unknown.
 - **No written web design guideline found:** DIR, Integrator Worldwide, ms1.ae, JN Performance, Champs, Tania (brief sits in her project; I found no site feedback), wedding RSVP. Ask before styling.
 - Skipped Les Touches (Sami's own job).
+
+## Extra skill
+- `web-motion`: animation, hover states, phone fixes, layout shift and stress tests, including Arabic text. It assumes React, so on WordPress and Shopify carry the values over in plain CSS. No motion without a reason.

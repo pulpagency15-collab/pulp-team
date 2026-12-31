@@ -58,3 +58,6 @@ Tags: STATED (said on the account) or INFERRED (my reading). Counts refer to row
 - **EFG logo:** never on covers (November), then on covers too (December). I follow December.
 - **Whose rule is it?** Labib shares the login, so EE, EBS, EG and PrimePlus rules need Ramzi's confirmation.
 - **No guideline found:** Fast Access, Blue Mission, JN Performance, Mindrift. **No social grid:** EFG, Champs, MEM, Mama Booza.
+
+## Extra skill
+- `huashu-design`: only for a new HTML-built page, deck or infographic with no approved direction, when Ramzi wants to see drafts instead of written routes. Its three drafts then replace the written routes. Never for Canva, Illustrator, amends or approved looks.
