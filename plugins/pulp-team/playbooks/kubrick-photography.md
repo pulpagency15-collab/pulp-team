@@ -58,5 +58,5 @@ From past image chats, March to December 2026, plus the image rows in Michelange
 
 ## Extra skills
 - `visual-image-prompts`: open it for model settings, food patterns and images that look AI. This playbook wins where they differ, because it comes from Ramzi's own feedback.
-- `visual-video-prompts`: AI video prompts and shot lists. For seamless product motion, still use real footage.
+- `visual-video-prompts`: AI video prompts and shot lists. Everything else about moving work is in `kubrick-video.md`.
 - Neither covers Midjourney.

@@ -23,6 +23,7 @@ Sharpening or contradicting the agent file:
 - **Closers.** No question, moral or "follow me" at the end of a script.
 - **Names.** Make the flavour or function obvious. Safe is acceptable.
 - **Arabic.** Gender-neutral plural for app copy. Order and dialect come from the card.
+- **Arabic that gives itself away** (December 2026 captions): «عادةً ما يُناقش... باعتباره», «لا كخيار», «تحت السيطرة» and «لتصل الفائدة» copy English sentences. Say who does what, in short verbs.
 
 ## Audit
 

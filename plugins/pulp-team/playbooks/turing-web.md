@@ -52,5 +52,8 @@ Quotes are STATED; the rest is INFERRED.
 - **No written web design guideline found:** DIR, Integrator Worldwide, ms1.ae, JN Performance, Champs, Tania (brief sits in her project; I found no site feedback), wedding RSVP. Ask before styling.
 - Skipped Les Touches (Sami's own job).
 
-## Extra skill
+## Extra skills
+- `impeccable`: run its check on every page before showing it, and its critique on a site audit. On live client sites, review only. It doesn't check Arabic.
+- `security-audit`: before any custom-coded site, form or dashboard goes live. Focused review first; a full audit needs Ramzi's yes because it is long and costly. Sami confirms findings.
+- Deconstructing a site he shares: `standards/deconstruct-a-site.md`.
 - `web-motion`: animation, hover states, phone fixes, layout shift and stress tests, including Arabic text. It assumes React, so on WordPress and Shopify carry the values over in plain CSS. No motion without a reason.

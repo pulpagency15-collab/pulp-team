@@ -39,6 +39,9 @@ S = stated, I = inferred. Evidence on research is thinner than on strategy; much
 6. Is the answer first, in words a newcomer follows?
 7. Is there a list of what I could not confirm, kept short?
 
+## Extra tool
+- **last30days** (when it is connected on Ramzi's computer): what people said about a topic this month on Instagram, Reddit, YouTube and others. Use it before a strategy or pitch. Treat it as direction, open the posts behind any claim, and say when the Gulf or Lebanon is thin.
+
 ## Contradictions and gaps
 - Full caveats (standing preference) vs "too many CHECK flags" (EFG). Put the answer in the work and unconfirmed items in one short list.
 - Client figures vs own research: Monoculture and DIR prefer research; GFuel and BYD assume. State which each time.
