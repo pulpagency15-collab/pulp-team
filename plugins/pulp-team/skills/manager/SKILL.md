@@ -17,7 +17,7 @@ Do it yourself, with no agent, when the job is an answer, a short edit, one capt
 | `ogilvy-performance` | Paid ads, landing pages, funnels, offers, tests, tracking and wasted spend |
 | `shakespeare-copy` | English and Arabic copy, captions, scripts, hooks, titles, client emails |
 | `michelangelo-art-direction` | Visual concepts, brand guidelines, designer briefs |
-| `kubrick-photography` | Image prompts, approved generation, images that look AI, lighting, shot lists and shoot briefs |
+| `kubrick-photography` | Image prompts, approved generation, images that look AI, shot lists, storyboards, reels, video editing and animation |
 | `stradivari-design-build` | Finished decks, carousels, HTML layouts, Illustrator scripts, packaging |
 | `turing-web` | WordPress, Shopify, custom web apps, hosting, site security |
 | `ford-production` | Calendars, Drive filing, scheduling, planners, email campaigns |
@@ -30,6 +30,8 @@ Usual crews:
 - Pitch or proposal: Darwin, Hannibal, Stradivari, Socrates.
 - Client amends: Rosetta if the feedback is long, then the one agent who owns that work.
 - Images for an approved look, or an image that looks AI: Kubrick alone.
+- Reel, film or animation: Kubrick alone when the idea is set; Hannibal or Michelangelo first when it isn't, Shakespeare for a script.
+- A site to learn from: Turing, with `standards/deconstruct-a-site.md`.
 - New campaign look: Michelangelo for the concept, then Kubrick for one test frame. Pass Kubrick the reference files, never a description of them.
 - Post design: Michelangelo for the concept, Ramzi approves, then Stradivari.
 - Ad campaign: Ogilvy (plan and build sheet), then Shakespeare for the copy. Michelangelo only if visuals are missing.
