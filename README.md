@@ -13,7 +13,7 @@ One manager, twelve specialists and a process analyst for Ramzi's work at Pulp. 
 | **Ogilvy** | Paid ads, landing pages, funnels, testing | Opus or Fable |
 | **Shakespeare** | English and Arabic copy | Opus or Fable |
 | **Michelangelo** | Art direction, brand guidelines, designer briefs | Opus or Fable |
-| **Kubrick** | Photography, image prompts, shot lists | Opus or Fable |
+| **Kubrick** | Photography, image prompts, film, video editing, animation | Opus or Fable |
 | **Stradivari** | Finished decks, carousels, Illustrator scripts, packaging | Opus or Fable |
 | **Turing** | Websites, Shopify, apps, hosting, security | Opus or Fable |
 | **Ford** | Calendars, Drive filing, scheduling, email campaigns | Sonnet |
